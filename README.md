@@ -109,7 +109,7 @@ La clase `CajeroAutomatico` debe tener:
 - **Lenguaje:** Java 17 o superior.
 - **Framework:** Spring Boot (Spring Web).
 - **Gestor de dependencias:** Maven o Gradle (a elección).
-- **Persistencia:** **Listas en memoria** (`ArrayList`, `LinkedList`, etc.) dentro de las clases de servicio. No se debe usar base de datos real (ni H2, ni MySQL, ni PostgreSQL).
+- **Persistencia:** **Listas en memoria** (`ArrayList`, `LinkedList`, etc.) dentro de las clases de servicio.
 
 ### 5.2. Estructura de Paquetes Sugerida
 
@@ -161,9 +161,9 @@ Esto se puede hacer desde el método `main` o mediante una clase de configuraci�
 
 ## 8. Formato de Entrega
 
-Entregar un archivo `.zip` que contenga:
+Entregar un repositorio que contenga:
 
-1. **Diagrama UML** en formato imagen (`.png` o `.jpg`) o como archivo `.md` con sintaxis Mermaid.
+1. **Diagrama UML** en formato imagen (`.png` o `.jpg`) o como archivo `.md` con sintaxis de Mermaid.
 2. **Código fuente** del proyecto Spring Boot completo (sin la carpeta `target` ni archivos compilados).
 3. **Captura de pantalla** de cada endpoint funcionando (puede ser desde el navegador, Postman o `curl`).
 
